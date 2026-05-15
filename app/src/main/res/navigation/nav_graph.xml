@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.nama_jatre.ui.main.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_scheduleFragment"
+            app:destination="@id/scheduleFragment"
+            app:popUpTo="@id/homeFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_lostFoundFragment"
+            app:destination="@id/lostFoundFragment"
+            app:popUpTo="@id/homeFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_parkingMapFragment"
+            app:destination="@id/parkingMapFragment"
+            app:popUpTo="@id/homeFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_storiesFragment"
+            app:destination="@id/storiesFragment"
+            app:popUpTo="@id/homeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/scheduleFragment"
+        android:name="com.example.nama_jatre.ui.schedule.ScheduleFragment"
+        android:label="Schedule"
+        tools:layout="@layout/fragment_schedule">
+        <action
+            android:id="@+id/action_scheduleFragment_to_eventDetailsFragment"
+            app:destination="@id/eventDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/eventDetailsFragment"
+        android:name="com.example.nama_jatre.ui.schedule.EventDetailsFragment"
+        android:label="Event Details"
+        tools:layout="@layout/fragment_event_details">
+        <argument
+            android:name="eventId"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/lostFoundFragment"
+        android:name="com.example.nama_jatre.ui.lostfound.LostFoundFragment"
+        android:label="Lost &amp; Found"
+        tools:layout="@layout/fragment_lost_found">
+        <action
+            android:id="@+id/action_lostFoundFragment_to_reportItemFragment"
+            app:destination="@id/reportItemFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reportItemFragment"
+        android:name="com.example.nama_jatre.ui.lostfound.ReportItemFragment"
+        android:label="Report Item"
+        tools:layout="@layout/fragment_report_item" />
+
+    <fragment
+        android:id="@+id/parkingMapFragment"
+        android:name="com.example.nama_jatre.ui.parking.ParkingMapFragment"
+        android:label="Parking &amp; Safety"
+        tools:layout="@layout/fragment_parking_map" />
+
+    <fragment
+        android:id="@+id/storiesFragment"
+        android:name="com.example.nama_jatre.ui.stories.StoriesFragment"
+        android:label="Cultural Stories"
+        tools:layout="@layout/fragment_stories">
+        <action
+            android:id="@+id/action_storiesFragment_to_storyDetailsFragment"
+            app:destination="@id/storyDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/storyDetailsFragment"
+        android:name="com.example.nama_jatre.ui.stories.StoryDetailsFragment"
+        android:label="Story Details"
+        tools:layout="@layout/fragment_story_details">
+        <argument
+            android:name="storyId"
+            android:defaultValue=""
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.nama_jatre.ui.about.AboutFragment"
+        android:label="About"
+        tools:layout="@layout/fragment_about" />
+
+</navigation>

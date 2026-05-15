@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="festival_marigold">#FF9800</color>
+    <color name="festival_marigold_light">#FFE0B2</color>
+    <color name="festival_marigold_dark">#E65100</color>
+    <color name="festival_rose">#F06292</color>
+    <color name="festival_rose_light">#FCE4EC</color>
+    <color name="festival_gold">#FFC107</color>
+    <color name="festival_leaf">#66BB6A</color>
+    <color name="bg_cream">#FFFDE7</color>
+    <color name="bg_soft_white">#FFF8F0</color>
+    <color name="text_dark_brown">#4E342E</color>
+    <color name="text_medium">#795548</color>
+    <color name="text_light">#A1887F</color>
+    <color name="errorColor">#B00020</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primaryColor">@color/festival_marigold</color>
+    <color name="primaryLightColor">@color/festival_marigold_light</color>
+    <color name="primaryDarkColor">@color/festival_marigold_dark</color>
+    <color name="secondaryColor">@color/festival_rose</color>
+    <color name="secondaryTextColor">@color/text_dark_brown</color>
+    <color name="backgroundColor">@color/bg_cream</color>
+    <color name="surfaceColor">@color/bg_soft_white</color>
+</resources>

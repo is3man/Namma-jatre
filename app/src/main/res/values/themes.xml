@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.NamaJatre" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/festival_marigold</item>
+        <item name="colorPrimaryVariant">@color/festival_marigold_dark</item>
+        <item name="colorPrimaryDark">@color/festival_marigold_dark</item>
+        <item name="colorSecondary">@color/festival_rose</item>
+        <item name="colorSurface">@color/bg_soft_white</item>
+        <item name="colorOnPrimary">@color/bg_soft_white</item>
+        <item name="colorOnSurface">@color/text_dark_brown</item>
+        <item name="colorAccent">@color/festival_gold</item>
+        <item name="android:colorBackground">@color/bg_cream</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:navigationBarColor">@color/bg_soft_white</item>
+        <item name="android:statusBarColor">@color/festival_marigold_dark</item>
+        <item name="materialCardViewStyle">@style/Widget.NamaJatre.Card</item>
+    </style>
+
+    <style name="Theme.NamaJatre" parent="Base.Theme.NamaJatre" />
+    <style name="Theme.NamaJatre.NoActionBar" parent="Base.Theme.NamaJatre" />
+    <style name="Theme.Nama_jatre" parent="Theme.NamaJatre" />
+    <style name="Theme.Nama_jatre.NoActionBar" parent="Theme.NamaJatre.NoActionBar" />
+</resources>

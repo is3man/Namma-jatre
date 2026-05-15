@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="80dp"
+    android:height="80dp"
+    android:viewportWidth="80"
+    android:viewportHeight="80">
+    <path android:fillColor="@color/festival_marigold_light" android:pathData="M0,0h80v80h-80z" />
+    <path android:fillColor="@color/festival_leaf" android:pathData="M16,58 L32,40 L44,52 L52,44 L66,58 Z" />
+    <path android:fillColor="@color/festival_gold" android:pathData="M54,18a8,8 0,1 0,0.1 0z" />
+</vector>

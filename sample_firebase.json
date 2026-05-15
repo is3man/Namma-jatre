@@ -1,0 +1,56 @@
+{
+  "schedules": {
+    "event1": {
+      "id": "event1",
+      "name": "Opening Ceremony",
+      "description": "Grand opening of the Jatre with local leaders.",
+      "time": "10:00 AM - 11:30 AM",
+      "location": "Main Stage",
+      "status": "Ongoing"
+    },
+    "event2": {
+      "id": "event2",
+      "name": "Folk Dance Performance",
+      "description": "Traditional Dollu Kunitha and Veeragase.",
+      "time": "12:00 PM - 02:00 PM",
+      "location": "Cultural Arena",
+      "status": "Upcoming"
+    }
+  },
+  "lost_found": {
+    "item1": {
+      "id": "item1",
+      "name": "Black Wallet",
+      "description": "Found near the food stalls.",
+      "contactInfo": "9876543210",
+      "imageUrl": "https://example.com/wallet.jpg",
+      "status": "Found",
+      "reportedTime": 1709456000000
+    }
+  },
+  "parking_locations": {
+    "zone1": {
+      "id": "zone1",
+      "name": "North Parking",
+      "latitude": 15.3647,
+      "longitude": 75.1240,
+      "type": "Parking"
+    },
+    "zone2": {
+      "id": "zone2",
+      "name": "Medical Center 1",
+      "latitude": 15.3650,
+      "longitude": 75.1245,
+      "type": "FirstAid"
+    }
+  },
+  "stories": {
+    "story1": {
+      "id": "story1",
+      "title": "History of the Temple",
+      "content": "The temple was built 500 years ago...",
+      "category": "History",
+      "imageUrl": "https://example.com/temple.jpg"
+    }
+  }
+}
